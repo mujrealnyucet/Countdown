@@ -29,12 +29,16 @@ function getOffset(targetDate) {
   const diff = targetDate - now;
 
   const timeLeft = {
-    days: Math.floor(diff / (1000 * 60 * 60 * 24)),
-    hours: Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)),
-    minutes: Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60)),
-    seconds: Math.floor((diff % (1000 * 60)) / 1000),
+    days: format(Math.floor(diff / (1000 * 60 * 60 * 24))),
+    hours: format(Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60))),
+    minutes: format(Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60))),
+    seconds: format(Math.floor((diff % (1000 * 60)) / 1000)),
   }
 
   //console.log(timeLeft) // Debugging
   return timeLeft;
+}
+
+function format(number) {
+    return String(number).padStart(2, '0');
 }
