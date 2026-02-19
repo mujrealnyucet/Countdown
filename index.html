@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.3.2/css/flag-icons.min.css" />
+    <title>Holiday Countdown</title>
+</head>
+
+<body>
+    <div class="container">
+        <div class="main-box">
+            <div class="information">
+                <h2 class="holiday-name"></h2>
+                <h3 class="holiday-date"></h3>
+            </div>
+            <div>
+                <h1 class="countdown"></h1>
+            </div>
+            <form class="country-select" name="countrySelect">
+                <input type="radio" name="country-radio" id="cz">
+                <label for="cz" class="fi fi-cz"></label>
+                <input type="radio" name="country-radio" id="de">
+                <label for="de" class="fi fi-de"></label>
+                <input type="radio" name="country-radio" id="us">
+                <label for="us" class="fi fi-us"></label>
+            </form>
+        </div>
+    </div>
+    <script type="module" src="main.js"></script>
+    <script type="module" src="dateApi.js"></script>
+</body>
+
+</html>
